@@ -32,6 +32,6 @@ Prioritise efficient execution, minimal context, targeted code changes and relia
 
 **Conventions:** Add content to `questions.js` in the same shape as the existing entries. Use the variables in `design.css`.
 
-**Build and deploy:** `npm install`, `npm run dev`, `npm run build` (into `dist/`). Pushes to `main` deploy to the Vercel project `rizz-app`.
+**Build and deploy:** `npm install`, `npm run dev`, `npm run build` (into `dist/`). The live version (Vercel project `rizz-app`) was uploaded from a computer in March 2026 and its design differs from `main`. **Don't promote a build of `main` to production** without asking the owner which version they want. Production is rolled back to the uploaded version, so pushes to `main` build but don't go live.
 
 **Limitations:** The names differ: repo `ALPHA-MALE-AI`, package and Vercel project `rizz-app`. This repository is public.
